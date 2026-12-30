@@ -1,0 +1,11 @@
+[project]
+name = "prompts-telegram-bot"
+version = "0.1.0"
+description = "Telegram bot for website prompts"
+requires-python = ">=3.12"
+dependencies = [
+    "python-telegram-bot>=21,<23",
+]
+
+[tool.uv]
+package = false
